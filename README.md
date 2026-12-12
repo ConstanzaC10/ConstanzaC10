@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hola, soy Constanza Contreras 👋
 
-<!--
-**ConstanzaC10/ConstanzaC10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de último año de **Ingeniería en Informática** en INACAP (Chillán, Chile).
+Me interesa el **desarrollo de software full stack** y la **arquitectura cloud**.
+Busco mi primer cargo como **Desarrolladora de Software Junior**.
 
-Here are some ideas to get you started:
+- 📍 Chillán, Región de Ñuble · disponibilidad para trabajar en Santiago
+- 💼 [LinkedIn](https://www.linkedin.com/in/constanza-contrerasalarcon)
+- 📫 constanza.contrerasalarcon1@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías
+
+**Lenguajes:** Python · JavaScript  
+**Backend y cloud:** Firebase (Firestore, Authentication, Hosting) · fundamentos de Arquitectura Cloud  
+**Bases de datos:** SQL · MySQL  
+**Herramientas:** Git · GitHub · Trello  
+**Metodologías:** Scrum · Metodologías Ágiles
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| **VIGIA** | App móvil (Android e iOS) y portal web para el cuidado y monitoreo de personas con movilidad reducida. Proyecto en equipo. | Firebase, Git (main / develop / feature) |
+| **Ñuble Emprende** | Vitrina web regional para dar visibilidad a emprendedores de Ñuble (KreadixStudio). | Web |
+| **Espacio3D Hogar** | Diseño de una tienda de comercio electrónico: modelo de negocio, experiencia de compra y prototipo. | E-commerce |
